@@ -16,7 +16,7 @@ UX elements for Jellyfin, including logos, fonts, and other elements shared acro
 .
 ├── branding                    # All images used for branding. 🧹
 │   ├── NSIS                    # Graphics used in the Windows installer.
-│   ├── SVG                     # Random assets linked to from too many places. ❌
+│   ├── SVG                     # Random assets linked to from too many places. ❌🧹
 │   ├── android                 # All visuals used for Android apps.
 │   │   ├── mobile              # Graphics for the android mobile app.
 │   │   │   ├── app             # Visual assets used in the app.
@@ -30,10 +30,14 @@ UX elements for Jellyfin, including logos, fonts, and other elements shared acro
 │   ├── tizen                   # All visuals used for the Tizen app.
 │   └── web                     # Graphics for the web app.
 │       └── favicons
+├── fonts                       # Typography used by the Jellyfin brand.
 ├── logos                       # Jellyfin logos in various formats.
-│   ├── PNG-4x
-│   ├── PNG-background-space
-│   └── SVG
+│   ├── debug                   # Subbrand for development purposes.
+│   │   ├── PNG
+│   │   └── SVG
+│   ├── PNG
+│   ├── SVG
+│   └── sources                 # Source files for Jellyfin's logo design.
 └── plugins                     # Thumbnails for plugins.
     ├── SVG
     └── repository              # 🧹
